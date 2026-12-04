@@ -1,0 +1,8 @@
+{
+  "name": "lvba-guardian",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "绿坝娘 · AI 上网守护精灵",
+  "main": "server.js"
+}
